@@ -4,15 +4,21 @@
     margin-bottom: 15px;
 }
 
-.main-content{
+main{
     padding: 20px;
-    background: whitesmoke;
     height: 100vh;
+    align-items: center;
+}
+
+table{
+    border: 1px solid black;
+    border-radius: 5px;
 }
 
 .img_table {
-    width: 150px;      
-    height: 240px;
+    width: 130px;      
+    height: 210px;
+    border-radius: 9px;
 }
 
 iframe {
@@ -20,6 +26,48 @@ iframe {
     height: 150px;
 }
 
+th{
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px;
+    background-color: antiquewhite;
+}
+
 td{
     font-size: 16px;
+    padding: 10px;
+}
+
+td, tr{
+    border: 1px solig grey;
+}
+
+.table-filmes__cartaz{
+    width: 300px;
+}
+
+
+.table-filmes__titulo{
+    width: 150px;
+    
+}
+
+.table-filmes__sinopse{
+    width: 390px;
+}
+
+.table-filmes__info{
+    width: 250px;
+}
+
+.table-filmes__elenco{
+    align-items: center;
+}
+
+.table-filmes__trailer{
+
+}
+
+.table-filmes__narr{
+
 }
