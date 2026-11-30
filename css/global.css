@@ -13,12 +13,16 @@ main{
     border: 1px solid black;
     margin: 20px;
     border-collapse: collapse;
-    height: 240px;
+
 }
 
 .img_table {
     width: 130px;      
     height: 210px;
+    border-radius: 9px;
+}
+
+img{
     border-radius: 9px;
 }
 
@@ -31,6 +35,7 @@ th{
     text-align: center;
     background: rgb(209, 57, 57);
     color:white;
+    padding: 4px;
 }
 td{
     font-size: 16px;
@@ -41,17 +46,27 @@ td, tr{
     border: 1px solid rgb(209, 207, 207);
 }
 
-.table-filmes__cartaz{
-    width: 200px;
+.text_sinopse {
+    text-align: justify;
 }
 
+.text_elenco{
+    text-align: center;   
+    vertical-align: middle; 
+}
+
+.table-filmes__cartaz{
+    width: 200px;
+    margin: 10px;
+}
 
 .table-filmes__titulo{
     width: 150px;
 }
 
 .table-filmes__sinopse{
-    width: 390px;
+    width: 330px;
+
 }
 
 .table-filmes__info{
@@ -60,10 +75,12 @@ td, tr{
 
 .table-filmes__elenco{
     align-items: center;
+    width: 200px;
 }
 
 .table-filmes__sinopse{
     width: 560px;
+    margin-right: 5px;
 }
 
 tfoot{
