@@ -1,0 +1,29 @@
+{
+  "name": "catalogo",
+  "version": "1.0.0",
+  "description": "Projeto com um catálogo de filmes, utilizando tabelas com html-semântico e css.",
+  "keywords": [
+    "tabelas",
+    "html",
+    "css",
+    "hmtl-semântico",
+    "acessibilidade",
+    "filmes",
+    "catálogo"
+  ],
+  "homepage": "https://github.com/SaraCristinaPereira/catalogo#readme",
+  "bugs": {
+    "url": "https://github.com/SaraCristinaPereira/catalogo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SaraCristinaPereira/catalogo.git"
+  },
+  "license": "ISC",
+  "author": "Sara",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
