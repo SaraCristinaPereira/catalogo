@@ -1,15 +1,17 @@
 @import url(./reset.css);
 
-
 main{
     height: 100vh;
     align-items: center;
     font-family: "Source Sans Pro", Arial, sans-serif;
-    background-color: rgb(226, 225, 225);
 }
 
 header{
     justify-content: center;
+}
+
+.header_cabecalho{
+    width: 100vw;
 }
 
 .header_title{
@@ -42,7 +44,7 @@ header{
 .img_logo{
     vertical-align: middle;
     margin-right: 10px;
-    height: 100px;
+    background-color: #062440;
 }
 
 .table-filmes{
@@ -57,6 +59,7 @@ header{
     border-collapse: collapse;
     margin-bottom: 20px;
     border-radius: 20px;
+
 }
 
 .img_table {
@@ -68,11 +71,6 @@ header{
 
 .img_table:hover{
     transform: scale(1.1,1.1);
-}
-
-
-img{
-    border-radius: 9px;
 }
 
 
