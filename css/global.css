@@ -9,9 +9,12 @@ main{
 }
 
 header{
+    align-items: center;
 }
 
 .header_title{
+    display: flex;
+    align-items: center;
     text-align: center;
     padding: 25px;
     color: white;
@@ -37,7 +40,8 @@ header{
 }
 
 .img_logo{
-    width: 100px;
+    vertical-align: middle;
+    margin-right: 10px;
     height: 100px;
 }
 
