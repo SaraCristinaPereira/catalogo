@@ -22,6 +22,12 @@ main{
     border-radius: 9px;
 }
 
+.img_table_1{
+    width: 149px;      
+    height: 210px;
+    border-radius: 9px;
+}
+
 img{
     border-radius: 9px;
 }
@@ -46,13 +52,27 @@ td, tr{
     border: 1px solid rgb(209, 207, 207);
 }
 
+.text_titulo{
+    text-align: center;
+}
+
 .text_sinopse {
     text-align: justify;
+    padding: 25px;
 }
 
 .text_elenco{
     text-align: center;   
     vertical-align: middle; 
+    padding: 15px;
+}
+
+.trailer{
+    padding: 20px;
+}
+
+.text_info{
+    padding: 20px;
 }
 
 .table-filmes__cartaz{
@@ -66,7 +86,10 @@ td, tr{
 
 .table-filmes__sinopse{
     width: 330px;
+}
 
+.text_audio{
+    padding: 25px;
 }
 
 .table-filmes__info{
