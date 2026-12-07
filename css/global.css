@@ -1,9 +1,10 @@
 @import url(./reset.css);
+@import url(./design-system.css);
 
 main{
     height: 100vh;
     align-items: center;
-    font-family: "Source Sans Pro", Arial, sans-serif;
+    font-family: var(--fonte-principal);
 }
 
 header{
@@ -19,24 +20,24 @@ header{
     align-items: center;
     text-align: center;
     padding: 25px;
-    color: white;
-    background-color: #062440;
-    font-size: 29px;
+    color: var(--cor-texto-claro);
+    background-color: var(--cor-primaria);
+    font-size: var(--fonte-tamanho-titulo-header);
 }
 
 .header_title2{
     margin-top: 35px;
     text-align: center;
     padding: 10px;
-    color: white;
-    background-color: #062440;
-    border-radius: 10px;
+    color: var(--cor-texto-claro);
+    background-color: var(--cor-primaria);
+    border-radius: var(--raio-borda-medio);
 }
 
 .banner{
     width: 1863px;
-    color: white;
-    background-color: #062440;
+    color: var(--cor-texto-claro);
+    background-color: var(--cor-primaria);
     margin-left: 22px;
     border-radius: 50%;
 }
@@ -44,28 +45,28 @@ header{
 .img_logo{
     vertical-align: middle;
     margin-right: 10px;
-    background-color: #062440;
+    background-color: var(--cor-primaria);
 }
 
 .table-filmes{
-    border: 1px solid black;
-    margin: 20px;
+    border: 1px solid var(--cor-borda-escuro);
+    margin: var(--espacamento-padrao);
     border-collapse: collapse;
 }
 
 .table-filmes__2{
-    border: 1px solid black;
-    margin: 20px;
+    border: 1px solid var(--cor-borda-escuro);
+    margin: var(--espacamento-padrao);
     border-collapse: collapse;
     margin-bottom: 20px;
-    border-radius: 20px;
+    border-radius: var(--raio-borda-grande);
 
 }
 
 .img_table {
     width: 140px;      
     height: 220px;
-    border-radius: 9px;
+    border-radius: var(--raio-borda-pequeno);
     transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
 }
 
@@ -81,18 +82,18 @@ iframe {
 
 th{
     text-align: center;
-    background: black;
-    color:white;
+    background: var(--cor-fundo-escuro);
+    color:var(--cor-texto-claro);
     padding: 4px;
-    font-size: 27px;
+    font-size: var(--fonte-tamanho-th);
 }
 td{
-    font-size: 15px;
+    font-size: var(--fonte-tamanho-td);
     padding: 10px;
 }
 
 td, tr{
-    border: 1px solid rgb(209, 207, 207);
+    border: 1px solid var(--cor-borda-clara);
 }
 
 .text_titulo{
@@ -111,11 +112,11 @@ td, tr{
 }
 
 .trailer{
-    padding: 20px;
+    padding: var(--espacamento-padrao);
 }
 
 .text_info{
-    padding: 20px;
+    padding: var(--espacamento-padrao);
 }
 
 .table-filmes__cartaz{
@@ -150,5 +151,6 @@ td, tr{
 }
 
 tfoot{
-    margin-top: 20px;
+    margin-top: var(--espacamento-padrao);
 }
+

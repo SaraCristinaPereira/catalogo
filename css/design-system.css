@@ -1,0 +1,17 @@
+:root {
+    --cor-primaria: #062440;
+    --cor-texto-claro: #ffffff;
+    --cor-fundo-escuro: #000000;
+    --cor-borda-escura: #000000;
+    --cor-borda-clara: rgb(209, 207, 207);
+
+    --fonte-principal: sans-serif;
+    --fonte-tamanho-titulo-header: 29px;
+    --fonte-tamanho-th: 27px;
+    --fonte-tamanho-td: 15px;
+
+    --espacamento-padrao: 20px;
+    --raio-borda-pequeno: 9px;
+    --raio-borda-medio: 10px;
+    --raio-borda-grande: 20px;
+}
