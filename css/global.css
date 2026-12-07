@@ -5,22 +5,46 @@ main{
     height: 100vh;
     align-items: center;
     font-family: "Source Sans Pro", Arial, sans-serif;
-
+    background-color: rgb(226, 225, 225);
 }
 
 .header_title{
     text-align: center;
     padding: 25px;
     color: white;
-    background-color: blue;
-    
+    background-color: #062440;
+    font-size: 29px;
+}
+
+.header_title2{
+    margin-top: 35px;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    background-color: #062440;
+    border-radius: 10px;
+}
+
+.banner{
+    width: 1863px;
+    color: white;
+    background-color: #062440;
+    margin-left: 22px;
+    border-radius: 50%;
 }
 
 .table-filmes{
     border: 1px solid black;
     margin: 20px;
     border-collapse: collapse;
-    border-radius: 15px;
+}
+
+.table-filmes__2{
+    border: 1px solid black;
+    margin: 20px;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border-radius: 20px;
 }
 
 .img_table {
@@ -49,7 +73,7 @@ th{
     background: black;
     color:white;
     padding: 4px;
-    font-size: 20px;
+    font-size: 27px;
 }
 td{
     font-size: 15px;
