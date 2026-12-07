@@ -1,19 +1,26 @@
 @import url(./reset.css);
 
-.header-title{
-    margin-bottom: 15px;
-}
 
 main{
     height: 100vh;
     align-items: center;
+    font-family: "Source Sans Pro", Arial, sans-serif;
+
+}
+
+.header_title{
+    text-align: center;
+    padding: 25px;
+    color: white;
+    background-color: blue;
+    
 }
 
 .table-filmes{
     border: 1px solid black;
     margin: 20px;
     border-collapse: collapse;
-
+    border-radius: 15px;
 }
 
 .img_table {
@@ -39,12 +46,13 @@ iframe {
 
 th{
     text-align: center;
-    background: rgb(209, 57, 57);
+    background: black;
     color:white;
     padding: 4px;
+    font-size: 20px;
 }
 td{
-    font-size: 16px;
+    font-size: 15px;
     padding: 10px;
 }
 
